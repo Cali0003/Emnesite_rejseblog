@@ -1,0 +1,374 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** font ****************/
+
+.finger-paint-regular {
+  font-family: "Finger Paint", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rubik-spray-paint-regular {
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.maitree-regular {
+  font-family: "Maitree", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/**************** Menu burger menu ******************/
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+@media screen and (max-width: 840px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+    margin-right: 10px;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+    border: none;
+  }
+}
+
+/**************** Menu desktop ******************/
+.logo img {
+  width: 100px;
+  height: 100px;
+  border-style: none;
+  margin-left: 20px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 15px;
+  margin-right: 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  color: black;
+  font-family: "Finger Paint", sans-serif;
+}
+
+.menu a:hover {
+  color: darkgreen;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 840px) {
+  .menu {
+    display: none;
+  }
+}
+
+/**************** Tekst ******************/
+h1 {
+  font-family: "Finger Paint", sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  margin-top: 2rem;
+  font-weight: 80;
+}
+h2 {
+  font-family: "Finger Paint", sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  font-weight: 80;
+  margin-bottom: 10px;
+  margin-top: 50px;
+}
+h3 {
+  text-align: center;
+  font-family: "Maitree", serif;
+  font-weight: 400;
+  font-size: 2rem;
+  margin-top: 1px;
+}
+h4 {
+  text-align: center;
+  font-family: "Maitree", serif;
+  font-weight: 400;
+  font-size: 1rem;
+  margin-top: 50px;
+}
+
+.h4_footer {
+  text-align: center;
+  font-family: "Maitree", serif;
+  font-weight: 100;
+  font-size: 1rem;
+}
+
+h5 {
+  font-family: "Finger Paint", sans-serif;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+p {
+  font-family: "Maitree", serif;
+  font-weight: 200;
+  font-size: 1rem;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.p_forside {
+  font-family: "Maitree", serif;
+  margin-left: 50px;
+  margin-right: 50px;
+  padding: 10px;
+  margin-bottom: 50px;
+}
+
+/************** Billder ******************/
+
+.polaroid_img {
+  width: 50%;
+  height: auto;
+}
+
+/************** Forside ******************/
+.forside_billeder {
+  padding: 50px;
+  margin-bottom: 50px;
+}
+
+/************** Rating ******************/
+
+.stjerne {
+  width: 80px;
+  height: auto;
+}
+
+.stjerne_grey {
+  width: 80px;
+  height: auto;
+  filter: grayscale(100%) brightness(180%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/************** Footer ******************/
+.forside_footer {
+  text-align: center;
+}
+
+.instagram {
+  width: 80px;
+  height: auto;
+  cursor: pointer;
+}
+
+.h5_footer {
+  font-family: "Finger Paint", sans-serif;
+  text-align: center;
+}
+
+h6 {
+  font-family: "Rubik Spray Paint", system-ui;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 300;
+  margin-top: 100px;
+}
+.rating-link {
+  text-decoration: none; /* fjerner understregning */
+  color: inherit; /* bruger samme farve som resten af teksten */
+  cursor: pointer; /* viser hånd-ikon når man hover */
+}
+.rating-link:hover {
+  color: #2a8f2a; /* ændrer farve ved hover */
+  transform: scale(1.05); /* gør teksten lidt større ved hover */
+}
+
+.top_ikon {
+  width: 80px;
+  height: auto;
+  align-items: center;
+  cursor: pointer;
+}
+
+.p_footer {
+  font-family: "Maitree", serif;
+  margin-left: 80px;
+  margin-right: 80px;
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+/************** knap ******************/
+
+.knap {
+  display: inline-block; /* Gør linket til en "knap" */
+  font-family: "Finger Paint", sans-serif;
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.knap:hover {
+  background-color: #68731a;
+  color: white;
+}
+
+.klikbart-billede {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.klikbart-billede:hover {
+  transform: scale(1.03); /* Lidt zoom ved hover */
+}
+
+.knap_forside {
+  display: inline-block; /* Gør linket til en "knap" */
+  font-family: "Finger Paint", sans-serif;
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+  padding: 10px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.knap_forside:hover {
+  background-color: #68731a;
+  color: white;
+}
+
+/*************** Desktop version ******************/
+@media (min-width: 840px) {
+  h1 {
+    font-family: "Finger Paint", sans-serif;
+    font-size: 6.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-weight: 80;
+  }
+  h2 {
+    font-family: "Finger Paint", sans-serif;
+    font-size: 4rem;
+    text-align: center;
+    font-weight: 80;
+  }
+  h3 {
+    text-align: center;
+    font-family: "Maitree", serif;
+    font-weight: 100;
+    font-size: 2rem;
+  }
+
+  .p_forside {
+    font-family: "Maitree", serif;
+    margin-left: 200px;
+    margin-right: 200px;
+    padding: 30px;
+    margin-bottom: 100px;
+  }
+
+  h5 {
+    font-family: "Finger Paint", sans-serif;
+    text-align: center;
+    margin-top: 10px;
+  }
+}
